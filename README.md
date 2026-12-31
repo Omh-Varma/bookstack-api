@@ -2,6 +2,9 @@
 
 A backend API for a VIT Vellore Central Library task (catalogue, physical copies, borrowing, returns, renewals, and overdue fines) with Swagger docs at `/docs` and a health check at `/`.
 
+- Repository: https://github.com/Omh-Varma/bookstack-api
+- Local API Docs: http://localhost:3000/docs
+
 ## Tech Stack
 - Node.js + TypeScript
 - Express 4
